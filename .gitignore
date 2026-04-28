@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.env
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+.DS_Store
+
+# 模型权重和数据
+*.pth
+*.pt
+*.ckpt
+*.bin
+data/
+checkpoints/
+
+# 输出
+runs/
+logs/
+output/
